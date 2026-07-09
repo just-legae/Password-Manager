@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../NATO-alphabet-start/.idea/NATO-alphabet-start.iml" filepath="$PROJECT_DIR$/../NATO-alphabet-start/.idea/NATO-alphabet-start.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/password-manager-start.iml" filepath="$PROJECT_DIR$/.idea/password-manager-start.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../randomBullGo!/.idea/randomBullGo!.iml" filepath="$PROJECT_DIR$/../randomBullGo!/.idea/randomBullGo!.iml" />
+    </modules>
+  </component>
+</project>
